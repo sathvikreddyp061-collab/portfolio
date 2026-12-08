@@ -6,7 +6,7 @@ import { motion, useInView } from "framer-motion";
 type Stat = { label: string; value: number; suffix?: string; prefix?: string; decimals?: number };
 
 const STATS: Stat[] = [
-  { label: "Years engineering", value: 5, suffix: "+" },
+  { label: "Years engineering", value: 8 },
   { label: "Pipelines in prod", value: 40, suffix: "+" },
   { label: "Events / second", value: 50, suffix: "K" },
   { label: "Cost saved", value: 38, suffix: "%" },
