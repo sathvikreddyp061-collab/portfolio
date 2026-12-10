@@ -6,7 +6,6 @@ import { motion, useInView } from "framer-motion";
 type Stat = { label: string; value: number; suffix?: string; prefix?: string; decimals?: number };
 
 const STATS: Stat[] = [
-  { label: "Years engineering", value: 8 },
   { label: "Pipelines in prod", value: 40, suffix: "+" },
   { label: "Events / second", value: 50, suffix: "K" },
   { label: "Cost saved", value: 38, suffix: "%" },
@@ -60,7 +59,7 @@ export default function StatsCounter() {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-15% 0px" }}
       transition={{ duration: 0.3 }}
-      className="grid grid-cols-2 gap-4 md:grid-cols-4"
+      className="grid grid-cols-2 gap-4 md:grid-cols-3"
     >
       {STATS.map((s) => (
         <Counter key={s.label} stat={s} />

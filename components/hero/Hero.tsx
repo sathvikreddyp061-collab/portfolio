@@ -190,8 +190,8 @@ export default function Hero() {
             variants={item}
             className="max-w-xl text-pretty text-base leading-relaxed text-white/70 md:text-lg"
           >
-            Eight years architecting <span className="text-white">real-time data systems</span>{" "}
-            for global fintech, US healthcare, and enterprise services.salesforce , cloud, Spark on Databricks, Kafka streams, AWS
+            Architecting <span className="text-white">real-time data systems</span>{" "}
+            for global fintech, US healthcare, and enterprise services. Salesforce, cloud, Spark on Databricks, Kafka streams, AWS
             lakehouses, embedded AI on Bedrock. I turn streaming chaos into sub-second
             decisions.
           </motion.p>
@@ -214,7 +214,6 @@ export default function Hero() {
           {/* Inline stats — minimal, confident */}
           <motion.div variants={item} className="mt-6 flex flex-wrap items-center gap-x-10 gap-y-4">
             {[
-              { k: "8", v: "Years" },
               { k: "3", v: "Domains" },
               { k: "40+", v: "Pipelines shipped" },
               { k: "50K", v: "Events/sec peak" },
